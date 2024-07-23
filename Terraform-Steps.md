@@ -45,3 +45,6 @@ Addsecurity group rule
 --3)Type=MYSQL/Aurora | Source=10.0.0.0/16
 IAM / Secrets Manager (???)
 Add code to be ran after image creation to create application (maybe reference GitHub?)
+
+Create Realtional Database (Amazon RDS)
+Create security group + open ports to connect to EC2 server
